@@ -19,7 +19,7 @@ class Solution {
             }
         }
         
-        int pre = 2*n;
+        int pre = Integer.MIN_VALUE;
         for(int i = n-1 ; i>=0 ;i--)
         {
             if(a[i] == c)
