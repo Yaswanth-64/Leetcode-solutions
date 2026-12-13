@@ -23,8 +23,20 @@ class Solution {
                 left++;
                 right--;
             }else{
-                return ispal(a,left+1,right) || ispal(a,left,right-1); 
+                f=1;
+                 r1 = ispal(a,left,right-1);
+                 r2 = ispal(a,left+1,right);
+                 
+                 if(r1) {
+                    left++;
+                    right = right-2;
+                 }else{
+                    left = left+2;
+                    right--;
+                 }
+                 if(!r1 && !r2) return false;
             }
-        }return true;
+        }if(r1 || r2 || f==0) return true;
+        else return false;
     }
 }
