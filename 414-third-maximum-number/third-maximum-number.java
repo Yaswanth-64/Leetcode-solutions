@@ -2,7 +2,7 @@ class Solution {
     public int thirdMax(int[] nums) {
         int n = nums.length;
         Arrays.sort(nums);
-        if(n<=2) return nums[n-1];
+        // if(n<=2) return nums[n-1];
         int dis=1;
         int i = n-2;
         while(i>=0)
