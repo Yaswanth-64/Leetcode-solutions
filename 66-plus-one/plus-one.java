@@ -17,7 +17,7 @@ class Solution {
         int b[] = new int [m];
         for(int i =0;i<m;i++)
         {
-            b[i]= Integer.valueOf(sm.charAt(i))-48;
+            b[i]= Integer.valueOf(sm.charAt(i))-'0';
         }return b;
         
     
