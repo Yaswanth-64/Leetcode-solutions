@@ -10,7 +10,7 @@ class Solution {
     }
     public int minStartValue(int[] nums) {
         int n = nums.length;
-        for(int i = 1 ;i<2250 ;i++)
+        for(int i = 1 ;i<2000 ;i++)
         {
             if(isval(i,nums)) return  i;
         }return 0;
